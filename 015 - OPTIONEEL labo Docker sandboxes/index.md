@@ -3,7 +3,7 @@
 note:
 
 - je hebt de theorieles over Docker sandboxes nodig
-- noteer je antwoorden op de vragen: je gebruikt ze in de eindopdracht
+- handig als je Docker sandboxes in de eindopdracht wilt gebruiken
 
 ---
 
