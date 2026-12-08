@@ -201,7 +201,7 @@ note:
 ## Tailscale
 
 - privénetwerk: een **tailnet**
-- versleutelde verbindingen (WireGuard)
+- versleutelde verbindingen
 
 note:
 
@@ -252,7 +252,7 @@ note:
 
 - voer de servercommando's in Bash uit op host, niet in een container
 - installeer op de bezoeker de client via [tailscale.com/download](https://tailscale.com/download) en meld aan
-- op een verse Ubuntu-server (kan op iets anders maar commando's zijn zo getest):
+- op een verse Ubuntu-server (kan ook anders, demonstratie in de les is met Nix):
   ```bash
   curl -fsSL https://tailscale.com/install.sh -o /tmp/install-tailscale.sh
   less /tmp/install-tailscale.sh
@@ -276,6 +276,7 @@ note:
 Op de server:
 
 ```bash
+# nota voor tijdens de les: ik heb dit al uitgevoerd op mijn PC thuis
 docker run -d --name tailscale-demo \
   -p 127.0.0.1:8080:80 nginx:stable-alpine
 curl http://127.0.0.1:8080
